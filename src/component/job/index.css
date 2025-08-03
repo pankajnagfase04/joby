@@ -1,0 +1,63 @@
+
+.main {
+    
+    height: auto;
+    background: linear-gradient(90deg, hwb(251 33% 37% / 0.259) 0%, #A8C0FF 100%);
+    background-size: cover;
+    justify-content: space-between;
+  
+}
+.right{
+    margin-top: 10px;
+
+}
+
+.input-cont{
+    border: none;
+    outline: none;
+    padding: 2px;
+    width: 250px;
+    border-radius: 5px;
+}
+.text-cont{
+    outline: none;
+    background: linear-gradient(#8d698d,#43533a);
+    width: 100%;
+    color: rgb(23, 23, 24) !important;
+    padding-bottom: 10px;
+    margin-top: 1px;
+    border-radius:10px ;
+}
+.text-cont p{
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+@media (max-width:768px) {
+    .main{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+       background: linear-gradient(#b8ccb8,hsla(141, 19%, 61%, 0.625),#637a63);
+    }
+    .row{
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+    }
+  
+}
+@media (max-width:375px) {
+    .main{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .row{
+    
+        display: flex;
+    }
+ 
+}
